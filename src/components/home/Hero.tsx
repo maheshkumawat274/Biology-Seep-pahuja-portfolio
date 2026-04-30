@@ -64,7 +64,7 @@ export const Hero = () => {
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8 }}
-          className="relative hidden md:block"
+          className="relative py-3"
         >
           <div className="relative z-10 rounded-[3rem] overflow-hidden border-8 border-brand-surface shadow-2xl">
             <img
@@ -75,24 +75,24 @@ export const Hero = () => {
           </div>
           
           {/* Floating Cards */}
-          <div className="absolute -left-12 top-1/4 glass p-6 rounded-3xl z-20 shadow-xl animate-bounce-slow">
+          <div className="absolute -left-6 sm:-left-12 top-7 md:top-1/4 glass p-2 sm:p-6 rounded-3xl z-20 shadow-xl animate-bounce-slow">
             <div className="flex items-center gap-4">
               <div className="bg-brand-yellow/20 p-3 rounded-2xl text-brand-yellow">
-                <BookOpen size={32} />
+                <BookOpen size={20} />
               </div>
               <div>
-                <div className="font-bold text-xl">500+</div>
-                <div className="text-xs text-gray-400 capitalize">Video Lectures</div>
+                <div className="font-bold text-md sm:text-xl">500+</div>
+                <div className="text-sm sm:text-xs text-gray-400 capitalize">Video Lectures</div>
               </div>
             </div>
           </div>
 
-          <div className="absolute -right-8 bottom-1/4 bg-brand-yellow p-6 rounded-3xl z-20 shadow-xl transform rotate-3">
+          <div className="absolute -right-5 sm:-right-8 bottom-10 sm:bottom-1/4 bg-brand-yellow p-3 sm:p-6 rounded-3xl z-20 shadow-xl transform rotate-3">
             <div className="flex items-center gap-4 text-brand-black">
-              <Users size={32} />
+              <Users size={20} />
               <div>
-                <div className="font-bold text-xl">99.2%</div>
-                <div className="text-xs font-semibold opacity-70 capitalize">Success Rate</div>
+                <div className="font-bold text-md sm:text-xl">99.2%</div>
+                <div className="text-sm sm:text-xs font-semibold opacity-70 capitalize">Success Rate</div>
               </div>
             </div>
           </div>
